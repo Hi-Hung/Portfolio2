@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille technologique — Charlie VO | BTS SIO SISR</title>
+    <meta name="description" content="Veille technologique de Charlie VO : sécurisation des serveurs Linux, réseaux et infrastructures auto-hébergées.">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#0f1319">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Veille technologique — Charlie VO | BTS SIO SISR">
+    <meta property="og:description" content="Veille technologique de Charlie VO : sécurisation des serveurs Linux, réseaux et infrastructures auto-hébergées.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23f5a524%22/></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme.js"></script>
+</head>
+
+<body>
+    <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">Charlie VO</a>
+            <button type="button" id="navToggle" class="nav-toggle" aria-controls="mainNav" aria-expanded="false">Menu</button>
+            <nav id="mainNav" aria-label="Navigation principale">
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li><a href="veille.html" aria-current="page">Veille</a></li><li><a href="cv.html">CV</a></li>
+                    <li><a href="contact.html" class="nav-btn">Me contacter</a></li>
+                    <li><button type="button" id="themeToggle" class="theme-toggle">Mode clair</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu">
+        <section class="page-header">
+            <div class="container">
+                <h1>Veille technologique</h1>
+                <p class="lead">Je suis surtout la sécurité des serveurs Linux et de l'auto-hébergement, parce que c'est là que mes cours et mes projets me mènent.</p>
+            </div>
+        </section>
+
+        <section class="section alt">
+            <div class="container">
+                <div class="card topic reveal">
+                    <span class="label">Ma thématique</span>
+                    <h2>Sécuriser les serveurs Linux et l'auto-hébergement</h2>
+                    <p>Les services exposés sur Internet sont attaqués en permanence. Je suis les nouvelles vulnérabilités (CVE), les conseils de durcissement et l'évolution des outils d'administration open source, pour savoir ce qu'il faut corriger et pourquoi.</p>
+                </div>
+                <h3 class="sub">Où je m'informe</h3>
+                <div class="grid">
+                    <article class="card reveal"><span class="label">Alertes officielles</span><h3>CERT-FR et ANSSI</h3><p>Avis de sécurité, alertes sur les vulnérabilités critiques et guides d'hygiène informatique de l'Agence nationale de la sécurité des systèmes d'information.</p></article>
+                    <article class="card reveal"><span class="label">Flux RSS</span><h3>Presse IT et open source</h3><p>Un agrégateur RSS qui regroupe LinuxFr, Le Monde Informatique, BleepingComputer et IT-Connect pour l'actualité système et réseau.</p></article>
+                    <article class="card reveal"><span class="label">Documentation et GitHub</span><h3>Notes de version</h3><p>Je surveille les mises à jour des outils que j'utilise : noyau Linux, OpenSSH et solutions de virtualisation.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- À FAIRE : remplacer chaque lien « Voir le site de la source » par l'URL exacte de l'article lu, renommer le lien en « Lire l'article », et vérifier la date de chaque article. -->
+        <section class="section">
+            <div class="container">
+                <h2>Mes dernières synthèses</h2>
+                <p class="section-desc">Quelques articles lus et résumés avec mes mots.</p>
+                <div class="articles">
+                    <article class="card reveal">
+                        <div class="meta"><span class="source">CERT-FR / ANSSI</span><span>Novembre 2026</span></div>
+                        <h3>Durcir l'accès SSH d'un serveur exposé</h3>
+                        <p>Les recommandations tournent autour de trois idées : remplacer le mot de passe par des clés (Ed25519), interdire la connexion directe en root et limiter les tentatives avec Fail2ban. Ça rejoint mon projet sur les droits d'accès et SSH.</p>
+                        <div class="tags"><span class="tag">Sécurité</span><span class="tag">OpenSSH</span><span class="tag">Linux</span></div>
+                        <a href="https://www.cert.ssi.gouv.fr/" class="more" target="_blank" rel="noopener noreferrer">Voir le site de la source</a>
+                    </article>
+                    <article class="card reveal">
+                        <div class="meta"><span class="source">IT-Connect</span><span>Octobre 2026</span></div>
+                        <h3>Segmenter son réseau avec des VLAN</h3>
+                        <p>Séparer les postes, les serveurs d'administration et le Wi-Fi invité limite la casse : si une machine est compromise, l'attaquant ne se déplace pas librement dans le réseau. C'est la logique de mon TP sur les VLAN.</p>
+                        <div class="tags"><span class="tag">Réseau</span><span class="tag">VLAN</span><span class="tag">Architecture</span></div>
+                        <a href="https://www.it-connect.fr/" class="more" target="_blank" rel="noopener noreferrer">Voir le site de la source</a>
+                    </article>
+                    <article class="card reveal">
+                        <div class="meta"><span class="source">LinuxFr</span><span>Septembre 2026</span></div>
+                        <h3>Nginx en serveur web et reverse proxy</h3>
+                        <p>Un retour sur Nginx pour servir un site statique ou faire reverse proxy en auto-hébergement : en-têtes de sécurité HTTP, TLS moderne et faible consommation de mémoire. Utile pour un petit serveur perso.</p>
+                        <div class="tags"><span class="tag">Nginx</span><span class="tag">Auto-hébergement</span><span class="tag">Web</span></div>
+                        <a href="https://linuxfr.org/" class="more" target="_blank" rel="noopener noreferrer">Voir le site de la source</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Charlie VO — BTS SIO SISR</p>
+            <div class="footer-links">
+                <a href="cv.html">CV</a>
+                <a href="veille.html">Veille</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://github.com/Hi-Hung" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/charlie-vo-141401352/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

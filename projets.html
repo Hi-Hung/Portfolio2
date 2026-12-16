@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets et expériences — Charlie VO | BTS SIO SISR</title>
+    <meta name="description" content="Projets et TP de Charlie VO (BTS SIO SISR), classés par blocs de compétences B1, B2 et B3, et expérience professionnelle.">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#0f1319">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Projets et expériences — Charlie VO | BTS SIO SISR">
+    <meta property="og:description" content="Projets et TP de Charlie VO (BTS SIO SISR), classés par blocs de compétences B1, B2 et B3, et expérience professionnelle.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23f5a524%22/></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme.js"></script>
+</head>
+
+<body>
+    <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">Charlie VO</a>
+            <button type="button" id="navToggle" class="nav-toggle" aria-controls="mainNav" aria-expanded="false">Menu</button>
+            <nav id="mainNav" aria-label="Navigation principale">
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li><li><a href="projets.html" aria-current="page">Projets</a></li><li><a href="veille.html">Veille</a></li><li><a href="cv.html">CV</a></li>
+                    <li><a href="contact.html" class="nav-btn">Me contacter</a></li>
+                    <li><button type="button" id="themeToggle" class="theme-toggle">Mode clair</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu">
+        <section class="page-header">
+            <div class="container">
+                <h1>Projets et expériences</h1>
+                <p class="lead">Mes TP et projets personnels, rangés selon les trois blocs du BTS. Pour chacun, je dis ce que j'ai réellement fait.</p>
+            </div>
+        </section>
+
+        <section class="section alt">
+            <div class="container">
+                <div class="filters" role="group" aria-label="Filtrer les projets par bloc">
+                    <button type="button" class="filter" data-filter="all" aria-pressed="true">Tous</button>
+                    <button type="button" class="filter" data-filter="b1" aria-pressed="false">Bloc 1 : support</button>
+                    <button type="button" class="filter" data-filter="b2" aria-pressed="false">Bloc 2 : systèmes et réseaux</button>
+                    <button type="button" class="filter" data-filter="b3" aria-pressed="false">Bloc 3 : cybersécurité</button>
+                </div>
+                <div class="projects">
+                    <article class="card project reveal" data-bloc="b1">
+                        <div class="meta"><span class="bloc">Bloc 1</span><span>Projet perso · 2026</span></div>
+                        <h3>Ce portfolio, hébergé chez moi</h3>
+                        <p>J'ai écrit ce site en HTML et CSS, sans framework, puis je l'ai mis en ligne sur mon propre serveur Linux. Ça m'oblige à gérer toute la chaîne, du code jusqu'au serveur web.</p>
+                        <ul class="list"><li><strong>Site :</strong> HTML5 et CSS3, responsive, sans dépendance externe.</li><li><strong>Mise en ligne :</strong> installation et configuration du serveur web, organisation des fichiers et de leurs droits sous Linux.</li></ul>
+                        <div class="tags"><span class="tag">HTML5 / CSS3</span><span class="tag">Linux</span><span class="tag">Auto-hébergement</span></div>
+                    </article>
+                    <article class="card project reveal" data-bloc="b1">
+                        <div class="meta"><span class="bloc">Bloc 1</span><span>Hardware · En continu</span></div>
+                        <h3>Montage, diagnostic et installation de PC</h3>
+                        <p>Je monte et démonte des PC par goût, et j'en profite pour apprendre à repérer les pannes.</p>
+                        <ul class="list"><li><strong>Montage :</strong> choix de composants compatibles (carte mère, CPU, RAM, SSD NVMe, alimentation), assemblage et refroidissement.</li><li><strong>Diagnostic :</strong> problèmes au démarrage (POST, connectique, barrettes mémoire) et tests de stabilité.</li><li><strong>Installation :</strong> réglages BIOS/UEFI, partitionnement et double démarrage Windows / Linux.</li></ul>
+                        <div class="tags"><span class="tag">Hardware PC</span><span class="tag">BIOS / UEFI</span><span class="tag">Dual-boot</span></div>
+                    </article>
+                    <article class="card project reveal" data-bloc="b2">
+                        <div class="meta"><span class="bloc">Bloc 2</span><span>TP réseaux · 2026</span></div>
+                        <h3>VLAN et routage inter-VLAN</h3>
+                        <p>Un TP sous Packet Tracer : simuler le réseau d'une entreprise découpé par services.</p>
+                        <ul class="list"><li><strong>Adressage :</strong> découpage d'un réseau IPv4 en sous-réseaux (CIDR) selon les besoins de chaque service.</li><li><strong>Commutation :</strong> création des VLAN, ports d'accès et liens trunk 802.1Q en ligne de commande Cisco IOS.</li><li><strong>Routage :</strong> routage inter-VLAN (router-on-a-stick) et DHCP.</li></ul>
+                        <div class="tags"><span class="tag">Packet Tracer</span><span class="tag">Cisco IOS</span><span class="tag">VLAN 802.1Q</span><span class="tag">IPv4 / DHCP</span></div>
+                    </article>
+                    <article class="card project reveal" data-bloc="b2">
+                        <div class="meta"><span class="bloc">Bloc 2</span><span>Labo · 2026</span></div>
+                        <h3>Un labo de machines virtuelles</h3>
+                        <p>Quelques VM qui communiquent entre elles, pour m'entraîner à tout administrer en ligne de commande.</p>
+                        <ul class="list"><li><strong>Virtualisation :</strong> VM Debian, Fedora et Windows Server, réseau NAT et interne, snapshots.</li><li><strong>Linux :</strong> paquets, processus et services (systemd) depuis le terminal.</li><li><strong>Réseau :</strong> IP statique, résolution de noms locale et tests de connectivité entre machines.</li></ul>
+                        <div class="tags"><span class="tag">VirtualBox / VMware</span><span class="tag">Debian / Fedora</span><span class="tag">Windows Server</span><span class="tag">Bash</span></div>
+                    </article>
+                    <article class="card project reveal" data-bloc="b3">
+                        <div class="meta"><span class="bloc">Bloc 3</span><span>Sécurité · 2026</span></div>
+                        <h3>Droits d'accès et SSH par clé</h3>
+                        <p>Appliquer le moindre privilège : chacun n'accède qu'à ce dont il a besoin, et les connexions d'administration sont chiffrées.</p>
+                        <ul class="list"><li><strong>Identités :</strong> comptes, groupes et permissions sur les dossiers, en POSIX sous Linux et en NTFS sous Windows.</li><li><strong>Accès distant :</strong> serveur OpenSSH avec authentification par clés et connexion directe en root désactivée.</li></ul>
+                        <div class="tags"><span class="tag">OpenSSH</span><span class="tag">POSIX / NTFS</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Expérience professionnelle</h2>
+                <p class="section-desc">Mon parcours en entreprise et ce que je cherche pour la suite.</p>
+                <div class="grid" style="grid-template-columns:1fr">
+                    <article class="card dashed reveal">
+                        <div class="card-row">
+                            <div><span class="bloc">Objectif actuel</span><h3 style="margin-top:10px">Un stage de 1re année en informatique</h3></div>
+                            <span class="tag">Nantes et Rennes</span>
+                        </div>
+                        <p>J'ai le permis et un véhicule, donc je peux rejoindre une équipe à Nantes comme à Rennes (DSI, ESN, collectivité ou PME). Support utilisateurs, déploiement de postes ou administration réseau : je veux surtout apprendre au contact de gens qui font ce métier.</p>
+                        <div class="actions" style="margin-top:8px">
+                            <a href="cv.html" class="btn btn-primary">Mon CV</a>
+                            <a href="contact.html" class="btn btn-ghost">Me proposer un stage</a>
+                        </div>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card-row">
+                            <div><span class="label">Expérience en entreprise</span><h3 style="margin-top:4px">Employé polyvalent chez Action</h3></div>
+                            <span class="tag">2025 · 6 mois</span>
+                        </div>
+                        <p>Six mois dans un magasin au rythme soutenu. Ce n'est pas de l'informatique, mais j'y ai appris des choses qui servent aussi au support.</p>
+                        <div class="exp-cols">
+                            <div>
+                                <h4>Ce que j'y faisais</h4>
+                                <ul class="list">
+                                    <li>Réception des livraisons et contrôle des marchandises.</li>
+                                    <li>Gestion des stocks et mise en rayon.</li>
+                                    <li>Accueil et orientation des clients.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4>Ce que j'en retiens</h4>
+                                <ul class="list">
+                                    <li><strong>Écoute :</strong> comprendre vite ce dont la personne a besoin.</li>
+                                    <li><strong>Rigueur :</strong> suivre précisément ce qui entre et sort, comme dans un parc informatique.</li>
+                                    <li><strong>Équipe :</strong> tenir les délais et les règles de sécurité en s'organisant à plusieurs.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Charlie VO — BTS SIO SISR</p>
+            <div class="footer-links">
+                <a href="cv.html">CV</a>
+                <a href="veille.html">Veille</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://github.com/Hi-Hung" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/charlie-vo-141401352/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
