@@ -105,4 +105,19 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         });
     }
+    /* ---------- Barre de progression de lecture ---------- */
+    const bar = document.createElement("div");
+    bar.className = "progress";
+    bar.setAttribute("aria-hidden", "true");
+    const nav = document.querySelector(".navbar");
+    if (nav) {
+        nav.appendChild(bar);
+        const update = function () {
+            const max = document.documentElement.scrollHeight - window.innerHeight;
+            bar.style.transform = "scaleX(" + (max > 400 ? Math.min(window.scrollY / max, 1) : 0) + ")";
+        };
+        window.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
+        update();
+    }
 });

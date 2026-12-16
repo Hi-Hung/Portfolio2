@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment ce site est hébergé — Charlie VO | BTS SIO SISR</title>
+    <meta name="description" content="Ce portfolio est un site statique servi depuis un serveur personnel Linux administré par Charlie VO. Ce que l'auto-hébergement implique.">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#0f1319">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Comment ce site est hébergé — Charlie VO | BTS SIO SISR">
+    <meta property="og:description" content="Ce portfolio est un site statique servi depuis un serveur personnel Linux administré par Charlie VO. Ce que l'auto-hébergement implique.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23f5a524%22/></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme.js"></script>
+</head>
+
+<body>
+    <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">Charlie VO</a>
+            <button type="button" id="navToggle" class="nav-toggle" aria-controls="mainNav" aria-expanded="false">Menu</button>
+            <nav id="mainNav" aria-label="Navigation principale">
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li><a href="veille.html">Veille</a></li><li><a href="cv.html">CV</a></li>
+                    <li><a href="contact.html" class="nav-btn">Me contacter</a></li>
+                    <li><button type="button" id="themeToggle" class="theme-toggle">Mode clair</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu">
+        <section class="page-header">
+            <div class="container">
+                <h1>Comment ce site est hébergé</h1>
+                <p class="lead">Ce portfolio ne tourne pas chez un hébergeur : il est servi depuis un serveur personnel que j'administre moi-même.</p>
+            </div>
+        </section>
+
+        <!-- À COMPLÉTER avec tes détails réels (type de machine, distribution Linux, serveur web, HTTPS, sauvegardes). Ne note que ce qui est vrai, même si c'est simple. -->
+        <section class="section alt">
+            <div class="container">
+                <div class="grid">
+                    <article class="card reveal">
+                        <h3>Le principe</h3>
+                        <p>Le site est statique : des fichiers HTML, CSS et un peu de JavaScript, sans base de données ni formulaire. Un serveur web les envoie tels quels au navigateur du visiteur.</p>
+                    </article>
+                    <article class="card reveal">
+                        <h3>Pourquoi je m'héberge</h3>
+                        <p>Je voulais comprendre toute la chaîne, du fichier HTML jusqu'au serveur qui le sert. C'est aussi un bon terrain d'entraînement pour ce que j'apprends en cours.</p>
+                    </article>
+                    <article class="card reveal">
+                        <h3>Les sujets à gérer</h3>
+                        <ul class="list">
+                            <li>Les mises à jour du système et du serveur web.</li>
+                            <li>Les droits sur les fichiers et les comptes.</li>
+                            <li>L'accès d'administration à distance, via SSH.</li>
+                            <li>Les sauvegardes.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Pour aller plus loin</h2>
+                <p class="section-desc">Ces sujets rejoignent mes projets et ma veille.</p>
+                <div class="actions">
+                    <a href="projets.html" class="btn btn-ghost">Mes projets</a>
+                    <a href="veille.html" class="btn btn-ghost">Ma veille</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Charlie VO — BTS SIO SISR</p>
+            <div class="footer-links">
+                <a href="cv.html">CV</a>
+                <a href="veille.html">Veille</a>
+                <a href="contact.html">Contact</a>
+                <a href="hebergement.html">Ce site</a>
+                <a href="https://github.com/Hi-Hung" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/charlie-vo-141401352/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

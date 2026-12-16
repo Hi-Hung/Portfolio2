@@ -192,3 +192,39 @@ a.value:hover{color:var(--accent)}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .reveal,.js .hero-text>*,.js .portrait{opacity:1!important;transform:none!important}
 }
+
+/* ===== Ajouts : en ce moment, niveaux, glossaire, captures, progression ===== */
+.now{display:grid;gap:12px;max-width:760px}
+.now li{display:flex;flex-direction:column;gap:2px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px}
+.now span{color:var(--muted);font-size:.94rem}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tools,.legend{display:flex;flex-wrap:wrap;gap:8px}
+.legend{margin-bottom:14px;font-size:.84rem;color:var(--muted)}
+.legend .tool{background:none;border:0;padding:0 14px 0 0}
+.tool{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 12px}
+.dot{width:10px;height:10px;border-radius:50%;border:2px solid var(--accent);flex:none}
+.lv-u .dot{background:var(--accent)}
+.lv-t .dot{background:linear-gradient(90deg,var(--accent) 50%,transparent 50%)}
+.lv-n .dot{background:transparent}
+
+.gloss{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.gloss dt{font-weight:700;font-size:1.05rem;letter-spacing:-.01em}
+.gloss dd{color:var(--muted);font-size:.94rem}
+
+.shot{margin:4px 0}
+.shot img{width:100%;border:1px solid var(--line);border-radius:10px}
+.shot figcaption{font-size:.84rem;color:var(--muted);margin-top:6px}
+.retex{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--alt)}
+.retex summary{cursor:pointer;font-weight:600;font-size:.94rem}
+.retex p{margin-top:8px}
+
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;pointer-events:none}
+
+@media print{
+  .navbar,.footer,.actions,.skip-link{display:none!important}
+  body{background:#fff;color:#000}
+  .js .reveal{opacity:1!important;transform:none!important}
+  .section,.page-header{padding:20px 0;border:0}
+  .card{break-inside:avoid;border-color:#bbb;background:#fff}
+}
